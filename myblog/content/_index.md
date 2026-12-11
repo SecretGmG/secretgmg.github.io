@@ -12,5 +12,3 @@ Welcome to my site.
 - Quantum tick tack toe
 - Fractal explorer
 - Optimal Hayday
-
-[Play the Nim Game here](/nim_game/nim.html)
